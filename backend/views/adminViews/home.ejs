@@ -1,0 +1,81 @@
+-<%- include('../partials/headers.ejs') %>
+<%- include('./myNav') %>
+
+
+<section>
+    <h1 align="center">Admin Home Page</h1>
+
+     <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>user ID</th>
+                <th>user Name</th>
+                <th>user Gender</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% userData.forEach((user)=>{  %>
+            
+            <tr>
+                <td><%= user.uid %></td>
+                <td><%= user.unm %></td>
+                 <td><%= user.gender %></td>
+
+            </tr>
+            
+            
+            
+            <%  })  %>
+        </tbody>
+     </table>
+
+
+    
+
+
+    <ul>
+    <% for (let i=0; i<4; i++) { %>
+        <li>
+         <%= fruits[i] %>
+        </li>
+     <% } %>
+    </ul>
+
+
+    <ul>
+        <% for(let ele of fruits) {%>
+        <li>
+            <%= ele %>
+
+        </li>
+        
+      <%  } %>
+    </ul>
+
+
+
+
+
+
+
+    <% if(isValid) {   %>
+     <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam modi quod animi quae, perferendis 
+        mollitia repudiandae, ab dignissimos, quas unde distinctio velit reiciendis esse ipsum exercitationem 
+        excepturi vel voluptas aliquid.
+     </p>
+    
+    <h3>User ID is Valid or Not</h3>
+    
+   <% }   else {  %>
+
+     <h3>Invalid User ID and Passward</h3>
+
+        <% }  %>
+
+
+</section>
+
+
+
+<%- include('../partials/footers.ejs') %>

@@ -1,0 +1,26 @@
+npm init
+
+after the delete of configuration file to regenerate it
+npm init -y(i will not ask about configuration and create package.json with default values)
+// to see all the download support
+npm list
+// to install and save a terminal
+npm install express -save
+
+npm install express -save-dev
+
+npm uninstall express
+
+// close  Server
+^c
+
+nodemon index.js(to start the file)
+
+how to use ejs()
+a) npm install ejs-save
+b) app.set("view engine",'ejs'),add inside o=index.js file
+c) create folder named as 'views'
+d) save design files using '.ejs'
+
+
+<%= variableName %>

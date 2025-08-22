@@ -1,0 +1,30 @@
+<%- include('./partials/headers.ejs') %>
+
+
+    <section>
+
+<form method="post">
+        <table class="table table-bordered w-50 mx-auto table-info mt-4">
+            <tbody>
+                <tr>
+                    <td>Email</td>
+                    <td><input type='email' name="mailId"/></td>
+                </tr>  
+                <tr>
+                    <td>Password</td>
+                    <td><input type='password' name="pwd"/></td>
+                </tr>
+                
+                <tr>
+                    <td><input type='submit' name="loginBtn" value="Login"></td>
+                </tr>
+            </tbody>
+        </table>
+</form>
+
+
+
+
+    </section>
+
+<%- include('./partials/footers.ejs') %>

@@ -1,0 +1,35 @@
+<%- include('../partials/headers.ejs') %>
+<%- include('./myNav.ejs') %>
+
+
+    <section>
+
+        <h1>Add User Page</h1>
+<form method="post">
+        <table class="table table-bordered w-50 mx-auto table-info mt-4">
+            <tbody>
+                <tr>
+                    <td>User Name</td>
+                    <td><input type='text' name="unm"/></td>
+                </tr>
+                <tr>
+                    <td>Password</td>
+                    <td><input type='password' name="pwd"/></td>
+                </tr>
+                <tr>
+                    <td>Email</td>
+                    <td><input type='email' name="mailId"/></td>
+                </tr>  
+                <tr>
+                    <td><input type='submit' name="addBtn"></td>
+                </tr>
+            </tbody>
+        </table>
+</form>
+
+
+
+
+    </section>
+
+<%- include('../partials/footers.ejs') %>
